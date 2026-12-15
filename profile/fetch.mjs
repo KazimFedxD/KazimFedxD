@@ -58,6 +58,7 @@ query Profile($login: String!, $repoLimit: Int!) {
         url
         description
         isFork
+        isPrivate
         stargazerCount
         forkCount
         primaryLanguage { name color }
@@ -190,7 +191,7 @@ if (!user) {
 const cc = user.contributionsCollection;
 const calendarDays = cc.contributionCalendar.weeks.flatMap((w) => w.contributionDays);
 
-const own = user.repositories.nodes.filter((r) => !r.isFork);
+const own = user.repositories.nodes.filter((r) => !r.isFork && !r.isPrivate);
 const stars = own.reduce((sum, r) => sum + r.stargazerCount, 0);
 
 const langBytes = new Map();
@@ -232,7 +233,8 @@ const payload = {
     issues: cc.totalIssueContributions,
     reviews: cc.totalPullRequestReviewContributions,
     repos: own.length,
-    publicRepos: user.repositories.totalCount,
+    publicRepos: own.length,
+    totalRepos: user.repositories.totalCount,
     stars,
     contributions: cc.contributionCalendar.totalContributions,
   },

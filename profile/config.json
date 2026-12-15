@@ -98,47 +98,47 @@
   ],
   "projects": [
     {
-      "name": "VoiceMatter",
-      "url": "https://github.com/KazimFedxD/VoiceMatter",
-      "description": "Voice dictation app that turns rough speech into clean, structured notes.",
+      "name": "TeachBack",
+      "url": "https://github.com/KazimFedxD/TeachBack",
+      "description": "Voice first app where you teach an AI student and it quizzes you back.",
       "language": "Python",
       "tags": [
         "python",
-        "django",
-        "speech"
+        "ai",
+        "education"
       ]
     },
     {
-      "name": "Nasa-App-Challenge-Game",
-      "url": "https://github.com/KazimFedxD/Nasa-App-Challenge-Game",
-      "description": "NASA Space Apps entry that plans regenerative farms with a real soil carbon model.",
-      "language": "Python",
+      "name": "SkillSwap",
+      "url": "https://github.com/KazimFedxD/SkillSwap",
+      "description": "Peer to peer skill exchange where students trade skills instead of money.",
+      "language": "TypeScript",
       "tags": [
-        "python",
-        "django",
-        "climate"
+        "typescript",
+        "react",
+        "dotnet"
       ]
     },
     {
-      "name": "KazimFedxD.github.io",
-      "url": "https://github.com/KazimFedxD/KazimFedxD.github.io",
-      "description": "My personal site on fedxd.net, the home of everything I build.",
+      "name": "FedxD.net",
+      "url": "https://fedxd.net",
+      "description": "My personal site and the home for everything I build, from backend apps to video.",
       "language": "JavaScript",
       "tags": [
-        "javascript",
-        "portfolio",
-        "fedxd.net"
+        "nextjs",
+        "typescript",
+        "portfolio"
       ]
     },
     {
-      "name": "FeXoBot",
-      "url": "https://github.com/KazimFedxD/FeXoBot",
-      "description": "Discord bot that automates community tasks and server moderation.",
-      "language": "Python",
+      "name": "BioRegen",
+      "url": "https://github.com/KazimFedxD/bioregen",
+      "description": "NASA Space Apps entry that plans regenerative farms with a real soil carbon model.",
+      "language": "TypeScript",
       "tags": [
-        "python",
-        "discord",
-        "automation"
+        "typescript",
+        "react",
+        "fastapi"
       ]
     }
   ],

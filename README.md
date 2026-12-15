@@ -45,18 +45,18 @@
 
 <table>
 <tr>
-<td width="49%" valign="top"><a href="https://github.com/KazimFedxD/VoiceMatter" target="_blank" rel="noopener">
+<td width="49%" valign="top"><a href="https://github.com/KazimFedxD/TeachBack" target="_blank" rel="noopener">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg">
-  <img alt="VoiceMatter: Voice dictation app that turns rough speech into clean, structured notes." src="profile/cards/project-1-light.svg" width="100%">
+  <img alt="TeachBack: Voice first app where you teach an AI student and it quizzes you back." src="profile/cards/project-1-light.svg" width="100%">
 </picture>
 </a></td>
-<td width="49%" valign="top"><a href="https://github.com/KazimFedxD/Nasa-App-Challenge-Game" target="_blank" rel="noopener">
+<td width="49%" valign="top"><a href="https://github.com/KazimFedxD/SkillSwap" target="_blank" rel="noopener">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg">
-  <img alt="Nasa-App-Challenge-Game: NASA Space Apps entry that plans regenerative farms with a real soil carbon model." src="profile/cards/project-2-light.svg" width="100%">
+  <img alt="SkillSwap: Peer to peer skill exchange where students trade skills instead of money." src="profile/cards/project-2-light.svg" width="100%">
 </picture>
 </a></td>
 </tr>
@@ -64,18 +64,18 @@
 
 <table>
 <tr>
-<td width="49%" valign="top"><a href="https://github.com/KazimFedxD/KazimFedxD.github.io" target="_blank" rel="noopener">
+<td width="49%" valign="top"><a href="https://fedxd.net" target="_blank" rel="noopener">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg">
-  <img alt="KazimFedxD.github.io: My personal site on fedxd.net, the home of everything I build." src="profile/cards/project-3-light.svg" width="100%">
+  <img alt="FedxD.net: My personal site and the home for everything I build, from backend apps to video." src="profile/cards/project-3-light.svg" width="100%">
 </picture>
 </a></td>
-<td width="49%" valign="top"><a href="https://github.com/KazimFedxD/FeXoBot" target="_blank" rel="noopener">
+<td width="49%" valign="top"><a href="https://github.com/KazimFedxD/bioregen" target="_blank" rel="noopener">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg">
-  <img alt="FeXoBot: Discord bot that automates community tasks and server moderation." src="profile/cards/project-4-light.svg" width="100%">
+  <img alt="BioRegen: NASA Space Apps entry that plans regenerative farms with a real soil carbon model." src="profile/cards/project-4-light.svg" width="100%">
 </picture>
 </a></td>
 </tr>
