@@ -1,0 +1,171 @@
+{
+  "username": "KazimFedxD",
+  "name": "Kazim Abbas",
+  "headerName": "KAZIM",
+  "role": "Backend engineer building real-time systems, AI tools and cinematic web apps",
+  "location": "Karachi, Pakistan",
+  "photo": {
+    "file": "profile/assets/photo.jpg",
+    "focus": {
+      "x": 0.5,
+      "y": 0.25,
+      "size": 0.29
+    }
+  },
+  "about": [
+    {
+      "date": "2026-12-15",
+      "message": "Building SkillSwap, an AI assisted peer to peer skill exchange platform"
+    },
+    {
+      "date": "2026-12-08",
+      "message": "Learning ASP.NET Core 10, EF Core and React 19 patterns"
+    },
+    {
+      "date": "2026-11-14",
+      "message": "Shipped the NASA Space Apps bioregen soil carbon planner"
+    },
+    {
+      "date": "2024-03-01",
+      "message": "Started writing production Python and Django backends"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "Django",
+      "icon": "django"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "fastapi"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "SQLite",
+      "icon": "sqlite"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "C#",
+      "icon": "csharp"
+    },
+    {
+      "name": ".NET",
+      "icon": "dotnet"
+    },
+    {
+      "name": "Java",
+      "icon": "openjdk"
+    },
+    {
+      "name": "Kotlin",
+      "icon": "kotlin"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "Linux",
+      "icon": "linux"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    }
+  ],
+  "projects": [
+    {
+      "name": "VoiceMatter",
+      "url": "https://github.com/KazimFedxD/VoiceMatter",
+      "description": "Voice dictation app that turns rough speech into clean, structured notes.",
+      "language": "Python",
+      "tags": [
+        "python",
+        "django",
+        "speech"
+      ]
+    },
+    {
+      "name": "Nasa-App-Challenge-Game",
+      "url": "https://github.com/KazimFedxD/Nasa-App-Challenge-Game",
+      "description": "NASA Space Apps entry that plans regenerative farms with a real soil carbon model.",
+      "language": "Python",
+      "tags": [
+        "python",
+        "django",
+        "climate"
+      ]
+    },
+    {
+      "name": "KazimFedxD.github.io",
+      "url": "https://github.com/KazimFedxD/KazimFedxD.github.io",
+      "description": "My personal site on fedxd.net, the home of everything I build.",
+      "language": "JavaScript",
+      "tags": [
+        "javascript",
+        "portfolio",
+        "fedxd.net"
+      ]
+    },
+    {
+      "name": "FeXoBot",
+      "url": "https://github.com/KazimFedxD/FeXoBot",
+      "description": "Discord bot that automates community tasks and server moderation.",
+      "language": "Python",
+      "tags": [
+        "python",
+        "discord",
+        "automation"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@fedxd_",
+      "url": "https://instagram.com/fedxd_",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@KazimFedxD",
+      "url": "https://github.com/KazimFedxD",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/kazim-abbas",
+      "url": "https://linkedin.com/in/kazim-abbas-861095210",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "abbaskazim135@gmail.com",
+      "url": "mailto:abbaskazim135@gmail.com",
+      "icon": "email"
+    }
+  ]
+}

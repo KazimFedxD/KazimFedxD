@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profile cards preview</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: #0f0b1c;
+    color: #f2effb;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 14px 20px;
+    background: #16122a;
+    border-bottom: 1px solid #2c2547;
+  }
+  header h1 { font-size: 15px; margin: 0; font-weight: 700; letter-spacing: .02em; }
+  header p { margin: 0; font-size: 12px; color: #a69ec2; }
+  .spacer { flex: 1; }
+  button {
+    font: inherit;
+    font-size: 12px;
+    padding: 7px 13px;
+    border-radius: 8px;
+    border: 1px solid #3a3160;
+    background: #221b3c;
+    color: #f2effb;
+    cursor: pointer;
+  }
+  button[aria-pressed="true"] { background: #6D4BD6; border-color: #6D4BD6; color: #fff; }
+  .panels { display: flex; gap: 24px; padding: 24px; align-items: flex-start; overflow-x: auto; }
+  .panel { flex: 0 0 auto; }
+  .panel h2 {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    color: #9a9aa2;
+    margin: 0 0 10px;
+    font-weight: 600;
+  }
+  .panel.light { background: #ffffff; color: #1E0B0C; border-radius: 14px; padding: 24px 0; }
+  .panel.dark { background: #100c1d; border-radius: 14px; padding: 24px 0; }
+  .readme { width: 1012px; }
+  .readme img { display: block; width: 100%; height: auto; }
+  .readme table { width: 100%; border-collapse: collapse; }
+  .readme td { padding: 0; vertical-align: top; }
+  .readme td + td { padding-left: 10px; }
+  .readme h1 { font-size: 28px; margin: 0 0 6px; }
+  .readme p { margin: 4px 0 14px; font-size: 13px; color: #6F6789; }
+  .panel.dark .readme p { color: #A69EC2; }
+  .readme .spacer-row { height: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Profile cards preview</h1>
+  <p>Rendered at GitHub README width (1012px)</p>
+  <div class="spacer"></div>
+  <button id="toggle-light" aria-pressed="false">Light</button>
+  <button id="toggle-dark" aria-pressed="false">Dark</button>
+</header>
+<div class="panels">
+  <div class="panel light">
+    <h2 style="padding: 0 24px;">Light</h2>
+    <div class="readme" id="light-readme"></div>
+  </div>
+  <div class="panel dark">
+    <h2 style="padding: 0 24px;">Dark</h2>
+    <div class="readme" id="dark-readme"></div>
+  </div>
+</div>
+<script>
+  const CARDS = [
+    { name: 'header', alt: 'Header' },
+    { name: 'about', alt: 'About' },
+    { name: 'stack', alt: 'Stack' },
+    { name: 'stats', alt: 'Stats' },
+    { name: 'languages', alt: 'Languages' },
+    { name: 'streak', alt: 'Streak' },
+    { name: 'projects-heading', alt: 'Projects' },
+    { name: 'project-1', alt: 'Project 1' },
+    { name: 'project-2', alt: 'Project 2' },
+    { name: 'project-3', alt: 'Project 3' },
+    { name: 'project-4', alt: 'Project 4' },
+    { name: 'link-1', alt: 'Link 1' },
+    { name: 'link-2', alt: 'Link 2' },
+    { name: 'link-3', alt: 'Link 3' },
+    { name: 'link-4', alt: 'Link 4' },
+    { name: 'footer', alt: 'Footer' },
+  ];
+  const PAIRS = [['stats', 'languages'], ['project-1', 'project-2'], ['project-3', 'project-4']];
+  const FOUR = ['link-1', 'link-2', 'link-3', 'link-4'];
+
+  function img(mode, name) {
+    return '<img src="../profile/cards/' + name + '-' + mode + '.svg" alt="' + name + '">';
+  }
+
+  function build(mode) {
+    let html = '<h1>Kazim Abbas</h1><p>Backend engineer building real-time systems, AI tools and cinematic web apps</p><p>Karachi, Pakistan &middot; KazimFedxD</p>';
+    html += '<div class="spacer-row"></div>' + img(mode, 'header');
+    html += '<div class="spacer-row"></div>' + img(mode, 'about');
+    html += '<div class="spacer-row"></div>' + img(mode, 'stack');
+    html += '<div class="spacer-row"></div>';
+    for (const pair of PAIRS) {
+      html += '<table><tr><td width="49%">' + img(mode, pair[0]) + '</td><td width="49%">' + img(mode, pair[1]) + '</td></tr></table>';
+      html += '<div class="spacer-row"></div>';
+    }
+    html += img(mode, 'streak');
+    html += '<div class="spacer-row"></div>' + img(mode, 'projects-heading');
+    html += '<div class="spacer-row"></div>';
+    html += '<table><tr>' + FOUR.map((n) => '<td width="23%">' + img(mode, n) + '</td>').join('') + '</tr></table>';
+    html += '<div class="spacer-row"></div>' + img(mode, 'footer');
+    return html;
+  }
+
+  document.getElementById('light-readme').innerHTML = build('light');
+  document.getElementById('dark-readme').innerHTML = build('dark');
+
+  const panels = document.querySelectorAll('.panel');
+  function setMode(mode) {
+    panels.forEach((panel) => { panel.style.display = mode === 'both' || panel.classList.contains(mode) ? 'block' : 'none'; });
+    document.getElementById('toggle-light').setAttribute('aria-pressed', String(mode === 'light'));
+    document.getElementById('toggle-dark').setAttribute('aria-pressed', String(mode === 'dark'));
+  }
+  document.getElementById('toggle-light').addEventListener('click', () => setMode('light'));
+  document.getElementById('toggle-dark').addEventListener('click', () => setMode('dark'));
+  setMode('both');
+</script>
+</body>
+</html>
