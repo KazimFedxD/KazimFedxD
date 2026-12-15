@@ -19,7 +19,7 @@ export async function aboutCard({ config, theme }) {
 
   const body = [];
   body.push(
-    `<rect x="36" y="52" width="${W - 72}" height="${H - 88}" rx="12" fill="${theme.mode === 'light' ? '#FFFFFF' : '#1A1430'}" opacity="${theme.mode === 'light' ? 0.55 : 0.5}" stroke="${theme.border}"/>`,
+    `<rect x="36" y="52" width="${W - 72}" height="${H - 88}" rx="12" fill="${theme.mode === 'light' ? '#FFFFFF' : '#1A1430'}" opacity="${theme.mode === 'light' ? 0.42 : 0.5}" stroke="${theme.border}"/>`,
   );
   body.push(
     `<circle cx="58" cy="36" r="5" fill="${theme.shades[2]}"/><circle cx="76" cy="36" r="5" fill="${theme.shades[1]}"/><circle cx="94" cy="36" r="5" fill="${theme.shades[0]}"/>`,

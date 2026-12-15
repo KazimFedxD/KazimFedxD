@@ -20,17 +20,17 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 export const THEME = {
   light: {
     mode: 'light',
-    card: '#FAF8FE',
-    border: '#E2DDF3',
-    text: '#1B1626',
-    sub: '#6F6789',
+    card: '#ECE6F8',
+    border: '#D4C9EF',
+    text: '#17122A',
+    sub: '#635B80',
     accent: '#6D4BD6',
     accent2: '#4B31A8',
     glow: '#A78BFA',
     signal: '#0E7A4E',
     signalBright: '#4FD69B',
-    shades: ['#EFEAFB', '#D6CDF9', '#B3A2F5', '#3FAE7C', '#0E7A4E'],
-    photoShades: ['#EFEAFB', '#D6CDF9', '#B3A2F5', '#8F74F2', '#5B3AC0'],
+    shades: ['#DFD5F6', '#C6B4F0', '#A78BFA', '#2E9E6E', '#0E7A4E'],
+    photoShades: ['#DFD5F6', '#C6B4F0', '#A78BFA', '#7E5CE8', '#5B3AC0'],
     shadow: 'rgba(27,22,38,0.10)',
   },
   dark: {

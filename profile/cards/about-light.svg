@@ -55,33 +55,33 @@ text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
 @media (prefers-reduced-motion: reduce) {
   .anim, .flip, .drop, .fade, .sweep { animation: none !important; }
 }</style>
-  <rect x="0.5" y="0.5" width="1279" height="323" rx="16" fill="#FAF8FE" stroke="#E2DDF3"/>
+  <rect x="0.5" y="0.5" width="1279" height="323" rx="16" fill="#ECE6F8" stroke="#D4C9EF"/>
   
-  <rect x="36" y="52" width="1208" height="236" rx="12" fill="#FFFFFF" opacity="0.55" stroke="#E2DDF3"/>
-  <circle cx="58" cy="36" r="5" fill="#B3A2F5"/><circle cx="76" cy="36" r="5" fill="#D6CDF9"/><circle cx="94" cy="36" r="5" fill="#EFEAFB"/>
-  <text x="118" y="41" font-size="14" fill="#6F6789" class="fade" style="--d:100">git log --graph --date=short</text>
+  <rect x="36" y="52" width="1208" height="236" rx="12" fill="#FFFFFF" opacity="0.42" stroke="#D4C9EF"/>
+  <circle cx="58" cy="36" r="5" fill="#A78BFA"/><circle cx="76" cy="36" r="5" fill="#C6B4F0"/><circle cx="94" cy="36" r="5" fill="#DFD5F6"/>
+  <text x="118" y="41" font-size="14" fill="#635B80" class="fade" style="--d:100">git log --graph --date=short</text>
   <text x="66" y="100" font-size="15" fill="#6D4BD6" font-weight="700" class="anim" style="--d:500">*</text>
   <text x="90" y="100" font-size="15" fill="#0E7A4E" class="anim" style="--d:590">6976bad</text>
-  <text x="160" y="100" font-size="13" fill="#6F6789" class="anim" style="--d:640">(HEAD -&gt; main)</text>
-  <text x="304" y="100" font-size="15" fill="#1B1626" class="anim" style="--d:640">Building SkillSwap, an AI assisted peer to peer skill exchange platform</text>
-  <text x="1208" y="100" font-size="14" fill="#6F6789" text-anchor="end" class="anim" style="--d:680">15 Dec</text>
+  <text x="160" y="100" font-size="13" fill="#635B80" class="anim" style="--d:640">(HEAD -&gt; main)</text>
+  <text x="304" y="100" font-size="15" fill="#17122A" class="anim" style="--d:640">Building SkillSwap, an AI assisted peer to peer skill exchange platform</text>
+  <text x="1208" y="100" font-size="14" fill="#635B80" text-anchor="end" class="anim" style="--d:680">15 Dec</text>
   <circle cx="48" cy="95" r="5" fill="#0E7A4E" class="anim" style="--d:500"/>
   <rect x="45.5" y="99" width="5" height="40" fill="#0E7A4E" class="anim" style="--d:760"/>
   <text x="66" y="144" font-size="15" fill="#6D4BD6" font-weight="700" class="anim" style="--d:920">*</text>
   <text x="90" y="144" font-size="15" fill="#0E7A4E" class="anim" style="--d:1010">701ea09</text>
-  <text x="172" y="144" font-size="15" fill="#1B1626" class="anim" style="--d:1060">Learning ASP.NET Core 10, EF Core and React 19 patterns</text>
-  <text x="1208" y="144" font-size="14" fill="#6F6789" text-anchor="end" class="anim" style="--d:1100">08 Dec</text>
+  <text x="172" y="144" font-size="15" fill="#17122A" class="anim" style="--d:1060">Learning ASP.NET Core 10, EF Core and React 19 patterns</text>
+  <text x="1208" y="144" font-size="14" fill="#635B80" text-anchor="end" class="anim" style="--d:1100">08 Dec</text>
   <circle cx="48" cy="139" r="5" fill="#0E7A4E" class="anim" style="--d:920"/>
   <rect x="45.5" y="143" width="5" height="40" fill="#0E7A4E" class="anim" style="--d:1180"/>
   <text x="66" y="188" font-size="15" fill="#6D4BD6" font-weight="700" class="anim" style="--d:1340">*</text>
   <text x="90" y="188" font-size="15" fill="#0E7A4E" class="anim" style="--d:1430">fda6f7b</text>
-  <text x="172" y="188" font-size="15" fill="#1B1626" class="anim" style="--d:1480">Shipped the NASA Space Apps bioregen soil carbon planner</text>
-  <text x="1208" y="188" font-size="14" fill="#6F6789" text-anchor="end" class="anim" style="--d:1520">14 Nov</text>
+  <text x="172" y="188" font-size="15" fill="#17122A" class="anim" style="--d:1480">Shipped the NASA Space Apps bioregen soil carbon planner</text>
+  <text x="1208" y="188" font-size="14" fill="#635B80" text-anchor="end" class="anim" style="--d:1520">14 Nov</text>
   <circle cx="48" cy="183" r="5" fill="#0E7A4E" class="anim" style="--d:1340"/>
   <rect x="45.5" y="187" width="5" height="40" fill="#0E7A4E" class="anim" style="--d:1600"/>
   <text x="66" y="232" font-size="15" fill="#6D4BD6" font-weight="700" class="anim" style="--d:1760">*</text>
   <text x="90" y="232" font-size="15" fill="#0E7A4E" class="anim" style="--d:1850">a6139e6</text>
-  <text x="172" y="232" font-size="15" fill="#1B1626" class="anim" style="--d:1900">Started writing production Python and Django backends</text>
-  <text x="1208" y="232" font-size="14" fill="#6F6789" text-anchor="end" class="anim" style="--d:1940">01 Mar</text>
+  <text x="172" y="232" font-size="15" fill="#17122A" class="anim" style="--d:1900">Started writing production Python and Django backends</text>
+  <text x="1208" y="232" font-size="14" fill="#635B80" text-anchor="end" class="anim" style="--d:1940">01 Mar</text>
   <circle cx="48" cy="227" r="5" fill="#0E7A4E" class="anim" style="--d:1760"/>
 </svg>

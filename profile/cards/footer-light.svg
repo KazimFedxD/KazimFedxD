@@ -55,9 +55,9 @@ text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
 @media (prefers-reduced-motion: reduce) {
   .anim, .flip, .drop, .fade, .sweep { animation: none !important; }
 }</style>
-  <rect x="0.5" y="0.5" width="1279" height="167" rx="16" fill="#FAF8FE" stroke="#E2DDF3"/>
+  <rect x="0.5" y="0.5" width="1279" height="167" rx="16" fill="#ECE6F8" stroke="#D4C9EF"/>
   
-  <text x="48" y="52" font-size="17" fill="#1B1626" class="anim" style="--d:100">$ git push origin main</text>
+  <text x="48" y="52" font-size="17" fill="#17122A" class="anim" style="--d:100">$ git push origin main</text>
   <text x="330" y="52" font-size="17" fill="#0E7A4E" class="anim" style="--d:4200">Everything up-to-date</text>
   <rect class="anim" style="--d:500" x="48" y="96" width="18" height="18" rx="5" fill="#0E7A4E"/>
   <rect class="anim" style="--d:605" x="72" y="96" width="18" height="18" rx="5" fill="#0E7A4E"/>
@@ -93,6 +93,6 @@ text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
   <rect class="anim" style="--d:3755" x="792" y="96" width="18" height="18" rx="5" fill="#0E7A4E"/>
   <rect class="anim" style="--d:3860" x="816" y="96" width="18" height="18" rx="5" fill="#0E7A4E"/>
   <rect class="anim" style="--d:3965" x="840" y="96" width="18" height="18" rx="5" fill="#0E7A4E"/>
-  <rect x="48" y="130" width="810" height="3" rx="1.5" fill="#E2DDF3" class="fade" style="--d:200"/>
-  <text x="1232" y="110" font-size="13" fill="#6F6789" text-anchor="end" class="anim" style="--d:300">fedxd.net - Karachi, Pakistan</text>
+  <rect x="48" y="130" width="810" height="3" rx="1.5" fill="#D4C9EF" class="fade" style="--d:200"/>
+  <text x="1232" y="110" font-size="13" fill="#635B80" text-anchor="end" class="anim" style="--d:300">fedxd.net - Karachi, Pakistan</text>
 </svg>

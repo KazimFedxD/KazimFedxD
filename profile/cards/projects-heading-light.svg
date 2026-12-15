@@ -55,24 +55,24 @@ text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
 @media (prefers-reduced-motion: reduce) {
   .anim, .flip, .drop, .fade, .sweep { animation: none !important; }
 }</style>
-  <rect x="0.5" y="0.5" width="1279" height="103" rx="16" fill="#FAF8FE" stroke="#E2DDF3"/>
+  <rect x="0.5" y="0.5" width="1279" height="103" rx="16" fill="#ECE6F8" stroke="#D4C9EF"/>
   
-  <text x="48" y="62" font-size="26" font-weight="700" fill="#1B1626" class="anim" style="--d:100">Projects</text>
-  <text x="200" y="62" font-size="14" fill="#6F6789" class="anim" style="--d:200">4 things I have been building</text>
-  <rect class="anim" style="--d:250" x="1216" y="44" width="12" height="12" rx="3" fill="#D6CDF9"/>
-  <rect class="anim" style="--d:320" x="1196" y="44" width="12" height="12" rx="3" fill="#B3A2F5"/>
-  <rect class="anim" style="--d:390" x="1176" y="44" width="12" height="12" rx="3" fill="#3FAE7C"/>
+  <text x="48" y="62" font-size="26" font-weight="700" fill="#17122A" class="anim" style="--d:100">Projects</text>
+  <text x="200" y="62" font-size="14" fill="#635B80" class="anim" style="--d:200">4 things I have been building</text>
+  <rect class="anim" style="--d:250" x="1216" y="44" width="12" height="12" rx="3" fill="#C6B4F0"/>
+  <rect class="anim" style="--d:320" x="1196" y="44" width="12" height="12" rx="3" fill="#A78BFA"/>
+  <rect class="anim" style="--d:390" x="1176" y="44" width="12" height="12" rx="3" fill="#2E9E6E"/>
   <rect class="anim" style="--d:460" x="1156" y="44" width="12" height="12" rx="3" fill="#0E7A4E"/>
   <rect class="anim" style="--d:530" x="1136" y="44" width="12" height="12" rx="3" fill="#0E7A4E"/>
-  <rect class="anim" style="--d:600" x="1116" y="44" width="12" height="12" rx="3" fill="#B3A2F5"/>
-  <rect class="anim" style="--d:670" x="1096" y="44" width="12" height="12" rx="3" fill="#3FAE7C"/>
+  <rect class="anim" style="--d:600" x="1116" y="44" width="12" height="12" rx="3" fill="#A78BFA"/>
+  <rect class="anim" style="--d:670" x="1096" y="44" width="12" height="12" rx="3" fill="#2E9E6E"/>
   <rect class="anim" style="--d:740" x="1076" y="44" width="12" height="12" rx="3" fill="#0E7A4E"/>
-  <rect class="anim" style="--d:810" x="1056" y="44" width="12" height="12" rx="3" fill="#D6CDF9"/>
+  <rect class="anim" style="--d:810" x="1056" y="44" width="12" height="12" rx="3" fill="#C6B4F0"/>
   <rect class="anim" style="--d:880" x="1036" y="44" width="12" height="12" rx="3" fill="#0E7A4E"/>
-  <rect class="anim" style="--d:950" x="1016" y="44" width="12" height="12" rx="3" fill="#3FAE7C"/>
+  <rect class="anim" style="--d:950" x="1016" y="44" width="12" height="12" rx="3" fill="#2E9E6E"/>
   <rect class="anim" style="--d:1020" x="996" y="44" width="12" height="12" rx="3" fill="#0E7A4E"/>
-  <rect class="anim" style="--d:1090" x="976" y="44" width="12" height="12" rx="3" fill="#D6CDF9"/>
-  <rect class="anim" style="--d:1160" x="956" y="44" width="12" height="12" rx="3" fill="#B3A2F5"/>
+  <rect class="anim" style="--d:1090" x="976" y="44" width="12" height="12" rx="3" fill="#C6B4F0"/>
+  <rect class="anim" style="--d:1160" x="956" y="44" width="12" height="12" rx="3" fill="#A78BFA"/>
   <rect class="anim" style="--d:1230" x="936" y="44" width="12" height="12" rx="3" fill="#0E7A4E"/>
   <rect class="anim" style="--d:1300" x="916" y="44" width="12" height="12" rx="3" fill="#0E7A4E"/>
 </svg>

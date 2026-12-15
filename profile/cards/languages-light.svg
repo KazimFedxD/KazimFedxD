@@ -55,10 +55,10 @@ text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
 @media (prefers-reduced-motion: reduce) {
   .anim, .flip, .drop, .fade, .sweep { animation: none !important; }
 }</style>
-  <rect x="0.5" y="0.5" width="629" height="343" rx="16" fill="#FAF8FE" stroke="#E2DDF3"/>
+  <rect x="0.5" y="0.5" width="629" height="343" rx="16" fill="#ECE6F8" stroke="#D4C9EF"/>
   
-  <text x="36" y="44" font-size="22" font-weight="700" fill="#1B1626" class="anim" style="--d:100">Languages</text>
-  <text x="594" y="44" font-size="13" fill="#6F6789" text-anchor="end" class="anim" style="--d:200">bytes written</text>
+  <text x="36" y="44" font-size="22" font-weight="700" fill="#17122A" class="anim" style="--d:100">Languages</text>
+  <text x="594" y="44" font-size="13" fill="#635B80" text-anchor="end" class="anim" style="--d:200">bytes written</text>
   <rect class="anim" style="--d:300" x="40" y="84" width="21" height="21" rx="4" fill="#3572A5"/>
   <rect class="anim" style="--d:322" x="63" y="84" width="21" height="21" rx="4" fill="#3572A5"/>
   <rect class="anim" style="--d:344" x="86" y="84" width="21" height="21" rx="4" fill="#3572A5"/>
@@ -158,27 +158,27 @@ text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
   <rect class="anim" style="--d:2412" x="178" y="291" width="21" height="21" rx="4" fill="#663399"/>
   <rect class="anim" style="--d:2434" x="201" y="291" width="21" height="21" rx="4" fill="#3D6117"/>
   <rect class="anim" style="--d:2456" x="224" y="291" width="21" height="21" rx="4" fill="#8B949E"/>
-  <rect class="anim" style="--d:2478" x="247" y="291" width="21" height="21" rx="4" fill="#EFEAFB"/>
+  <rect class="anim" style="--d:2478" x="247" y="291" width="21" height="21" rx="4" fill="#DFD5F6"/>
   <rect class="anim" style="--d:600" x="296" y="88" width="12" height="12" rx="3" fill="#3572A5"/>
-  <text x="318" y="98" font-size="13" fill="#1B1626" class="anim" style="--d:640">Python</text>
-  <text x="594" y="98" font-size="13" fill="#6F6789" text-anchor="end" class="anim" style="--d:680">76.4%</text>
+  <text x="318" y="98" font-size="13" fill="#17122A" class="anim" style="--d:640">Python</text>
+  <text x="594" y="98" font-size="13" fill="#635B80" text-anchor="end" class="anim" style="--d:680">76.4%</text>
   <rect class="anim" style="--d:720" x="296" y="116" width="12" height="12" rx="3" fill="#f1e05a"/>
-  <text x="318" y="126" font-size="13" fill="#1B1626" class="anim" style="--d:760">JavaScript</text>
-  <text x="594" y="126" font-size="13" fill="#6F6789" text-anchor="end" class="anim" style="--d:800">8.5%</text>
+  <text x="318" y="126" font-size="13" fill="#17122A" class="anim" style="--d:760">JavaScript</text>
+  <text x="594" y="126" font-size="13" fill="#635B80" text-anchor="end" class="anim" style="--d:800">8.5%</text>
   <rect class="anim" style="--d:840" x="296" y="144" width="12" height="12" rx="3" fill="#e34c26"/>
-  <text x="318" y="154" font-size="13" fill="#1B1626" class="anim" style="--d:880">HTML</text>
-  <text x="594" y="154" font-size="13" fill="#6F6789" text-anchor="end" class="anim" style="--d:920">6.1%</text>
+  <text x="318" y="154" font-size="13" fill="#17122A" class="anim" style="--d:880">HTML</text>
+  <text x="594" y="154" font-size="13" fill="#635B80" text-anchor="end" class="anim" style="--d:920">6.1%</text>
   <rect class="anim" style="--d:960" x="296" y="172" width="12" height="12" rx="3" fill="#3178c6"/>
-  <text x="318" y="182" font-size="13" fill="#1B1626" class="anim" style="--d:1000">TypeScript</text>
-  <text x="594" y="182" font-size="13" fill="#6F6789" text-anchor="end" class="anim" style="--d:1040">5.4%</text>
+  <text x="318" y="182" font-size="13" fill="#17122A" class="anim" style="--d:1000">TypeScript</text>
+  <text x="594" y="182" font-size="13" fill="#635B80" text-anchor="end" class="anim" style="--d:1040">5.4%</text>
   <rect class="anim" style="--d:1080" x="296" y="200" width="12" height="12" rx="3" fill="#663399"/>
-  <text x="318" y="210" font-size="13" fill="#1B1626" class="anim" style="--d:1120">CSS</text>
-  <text x="594" y="210" font-size="13" fill="#6F6789" text-anchor="end" class="anim" style="--d:1160">1.6%</text>
+  <text x="318" y="210" font-size="13" fill="#17122A" class="anim" style="--d:1120">CSS</text>
+  <text x="594" y="210" font-size="13" fill="#635B80" text-anchor="end" class="anim" style="--d:1160">1.6%</text>
   <rect class="anim" style="--d:1200" x="296" y="228" width="12" height="12" rx="3" fill="#3D6117"/>
-  <text x="318" y="238" font-size="13" fill="#1B1626" class="anim" style="--d:1240">TeX</text>
-  <text x="594" y="238" font-size="13" fill="#6F6789" text-anchor="end" class="anim" style="--d:1280">1.4%</text>
+  <text x="318" y="238" font-size="13" fill="#17122A" class="anim" style="--d:1240">TeX</text>
+  <text x="594" y="238" font-size="13" fill="#635B80" text-anchor="end" class="anim" style="--d:1280">1.4%</text>
   <rect class="anim" style="--d:1320" x="296" y="256" width="12" height="12" rx="3" fill="#8B949E"/>
-  <text x="318" y="266" font-size="13" fill="#1B1626" class="anim" style="--d:1360">Other</text>
-  <text x="594" y="266" font-size="13" fill="#6F6789" text-anchor="end" class="anim" style="--d:1400">0.6%</text>
-  <text x="40" y="332" font-size="12" fill="#6F6789" class="fade" style="--d:200">each square is 1%</text>
+  <text x="318" y="266" font-size="13" fill="#17122A" class="anim" style="--d:1360">Other</text>
+  <text x="594" y="266" font-size="13" fill="#635B80" text-anchor="end" class="anim" style="--d:1400">0.6%</text>
+  <text x="40" y="332" font-size="12" fill="#635B80" class="fade" style="--d:200">each square is 1%</text>
 </svg>

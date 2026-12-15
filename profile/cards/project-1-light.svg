@@ -55,20 +55,20 @@ text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
 @media (prefers-reduced-motion: reduce) {
   .anim, .flip, .drop, .fade, .sweep { animation: none !important; }
 }</style>
-  <rect x="0.5" y="0.5" width="629" height="211" rx="16" fill="#FAF8FE" stroke="#E2DDF3"/>
+  <rect x="0.5" y="0.5" width="629" height="211" rx="16" fill="#ECE6F8" stroke="#D4C9EF"/>
   
-  <rect x="26" y="26" width="30" height="30" rx="8" fill="#EFEAFB" stroke="#E2DDF3" class="anim" style="--d:100"/>
-  <path d="M35 37 l7 -4 l7 4 l-7 4 z" fill="#3FAE7C" class="anim" style="--d:180"/><path d="M35 37 v9 l7 4 v-9 z" fill="#B3A2F5" class="anim" style="--d:220"/><path d="M49 37 v9 l-7 4 v-9 z" fill="#D6CDF9" class="anim" style="--d:260"/>
-  <text x="70" y="50" font-size="19" font-weight="700" fill="#1B1626" class="anim" style="--d:140">VoiceMatter</text>
+  <rect x="26" y="26" width="30" height="30" rx="8" fill="#DFD5F6" stroke="#D4C9EF" class="anim" style="--d:100"/>
+  <path d="M35 37 l7 -4 l7 4 l-7 4 z" fill="#2E9E6E" class="anim" style="--d:180"/><path d="M35 37 v9 l7 4 v-9 z" fill="#A78BFA" class="anim" style="--d:220"/><path d="M49 37 v9 l-7 4 v-9 z" fill="#C6B4F0" class="anim" style="--d:260"/>
+  <text x="70" y="50" font-size="19" font-weight="700" fill="#17122A" class="anim" style="--d:140">VoiceMatter</text>
   <circle cx="58" cy="67" r="4" fill="#3572A5" class="anim" style="--d:200"/>
-  <text x="70" y="71" font-size="12" fill="#6F6789" class="anim" style="--d:180">Python</text>
-  <text x="28" y="104" font-size="13" fill="#1B1626" class="anim" style="--d:240">Voice dictation app that turns rough speech into clean,</text>
-  <text x="28" y="125" font-size="13" fill="#1B1626" class="anim" style="--d:310">structured notes.</text>
-  <rect x="28" y="160" width="62" height="22" rx="11" fill="#EFEAFB" stroke="#E2DDF3" class="anim" style="--d:420"/>
-  <text x="38" y="175" font-size="11" fill="#6F6789" class="anim" style="--d:460">python</text>
-  <rect x="98" y="160" width="62" height="22" rx="11" fill="#EFEAFB" stroke="#E2DDF3" class="anim" style="--d:510"/>
-  <text x="108" y="175" font-size="11" fill="#6F6789" class="anim" style="--d:550">django</text>
-  <rect x="168" y="160" width="62" height="22" rx="11" fill="#EFEAFB" stroke="#E2DDF3" class="anim" style="--d:600"/>
-  <text x="178" y="175" font-size="11" fill="#6F6789" class="anim" style="--d:640">speech</text>
-  <text x="602" y="175" font-size="12" fill="#6F6789" text-anchor="end" class="anim" style="--d:500">view repo -&gt;</text>
+  <text x="70" y="71" font-size="12" fill="#635B80" class="anim" style="--d:180">Python</text>
+  <text x="28" y="104" font-size="13" fill="#17122A" class="anim" style="--d:240">Voice dictation app that turns rough speech into clean,</text>
+  <text x="28" y="125" font-size="13" fill="#17122A" class="anim" style="--d:310">structured notes.</text>
+  <rect x="28" y="160" width="62" height="22" rx="11" fill="#DFD5F6" stroke="#D4C9EF" class="anim" style="--d:420"/>
+  <text x="38" y="175" font-size="11" fill="#635B80" class="anim" style="--d:460">python</text>
+  <rect x="98" y="160" width="62" height="22" rx="11" fill="#DFD5F6" stroke="#D4C9EF" class="anim" style="--d:510"/>
+  <text x="108" y="175" font-size="11" fill="#635B80" class="anim" style="--d:550">django</text>
+  <rect x="168" y="160" width="62" height="22" rx="11" fill="#DFD5F6" stroke="#D4C9EF" class="anim" style="--d:600"/>
+  <text x="178" y="175" font-size="11" fill="#635B80" class="anim" style="--d:640">speech</text>
+  <text x="602" y="175" font-size="12" fill="#635B80" text-anchor="end" class="anim" style="--d:500">view repo -&gt;</text>
 </svg>
