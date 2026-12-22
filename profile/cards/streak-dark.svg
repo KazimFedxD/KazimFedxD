@@ -454,6 +454,7 @@ text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
   <rect class="anim" style="--d:613" x="809" y="212" width="12" height="12" rx="3" fill="#191531"/>
   <rect class="anim" style="--d:614" x="824" y="122" width="12" height="12" rx="3" fill="#191531"/>
   <rect class="anim" style="--d:615" x="824" y="137" width="12" height="12" rx="3" fill="#3CF28A"/>
+  <rect class="anim" style="--d:616" x="824" y="152" width="12" height="12" rx="3" fill="#191531"/>
   <text x="44" y="254" font-size="11" fill="#A69EC2" class="fade" style="--d:200">less</text>
   <rect class="anim" style="--d:300" x="78" y="245" width="12" height="12" rx="3" fill="#191531"/>
   <rect class="anim" style="--d:360" x="94" y="245" width="12" height="12" rx="3" fill="#2E2559"/>
