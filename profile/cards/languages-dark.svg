@@ -142,7 +142,7 @@ text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
   <rect class="anim" style="--d:2060" x="40" y="268" width="21" height="21" rx="4" fill="#3178c6"/>
   <rect class="anim" style="--d:2082" x="63" y="268" width="21" height="21" rx="4" fill="#3178c6"/>
   <rect class="anim" style="--d:2104" x="86" y="268" width="21" height="21" rx="4" fill="#3178c6"/>
-  <rect class="anim" style="--d:2126" x="109" y="268" width="21" height="21" rx="4" fill="#3178c6"/>
+  <rect class="anim" style="--d:2126" x="109" y="268" width="21" height="21" rx="4" fill="#e34c26"/>
   <rect class="anim" style="--d:2148" x="132" y="268" width="21" height="21" rx="4" fill="#e34c26"/>
   <rect class="anim" style="--d:2170" x="155" y="268" width="21" height="21" rx="4" fill="#e34c26"/>
   <rect class="anim" style="--d:2192" x="178" y="268" width="21" height="21" rx="4" fill="#e34c26"/>
@@ -151,23 +151,23 @@ text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
   <rect class="anim" style="--d:2258" x="247" y="268" width="21" height="21" rx="4" fill="#e34c26"/>
   <rect class="anim" style="--d:2280" x="40" y="291" width="21" height="21" rx="4" fill="#e34c26"/>
   <rect class="anim" style="--d:2302" x="63" y="291" width="21" height="21" rx="4" fill="#e34c26"/>
-  <rect class="anim" style="--d:2324" x="86" y="291" width="21" height="21" rx="4" fill="#e34c26"/>
+  <rect class="anim" style="--d:2324" x="86" y="291" width="21" height="21" rx="4" fill="#7355dd"/>
   <rect class="anim" style="--d:2346" x="109" y="291" width="21" height="21" rx="4" fill="#7355dd"/>
   <rect class="anim" style="--d:2368" x="132" y="291" width="21" height="21" rx="4" fill="#7355dd"/>
-  <rect class="anim" style="--d:2390" x="155" y="291" width="21" height="21" rx="4" fill="#7355dd"/>
+  <rect class="anim" style="--d:2390" x="155" y="291" width="21" height="21" rx="4" fill="#663399"/>
   <rect class="anim" style="--d:2412" x="178" y="291" width="21" height="21" rx="4" fill="#663399"/>
   <rect class="anim" style="--d:2434" x="201" y="291" width="21" height="21" rx="4" fill="#663399"/>
-  <rect class="anim" style="--d:2456" x="224" y="291" width="21" height="21" rx="4" fill="#663399"/>
-  <rect class="anim" style="--d:2478" x="247" y="291" width="21" height="21" rx="4" fill="#8B949E"/>
+  <rect class="anim" style="--d:2456" x="224" y="291" width="21" height="21" rx="4" fill="#8B949E"/>
+  <rect class="anim" style="--d:2478" x="247" y="291" width="21" height="21" rx="4" fill="#191531"/>
   <rect class="anim" style="--d:600" x="296" y="88" width="12" height="12" rx="3" fill="#f1e05a"/>
   <text x="318" y="98" font-size="13" fill="#F2EFFB" class="anim" style="--d:640">JavaScript</text>
-  <text x="594" y="98" font-size="13" fill="#A69EC2" text-anchor="end" class="anim" style="--d:680">35.9%</text>
+  <text x="594" y="98" font-size="13" fill="#A69EC2" text-anchor="end" class="anim" style="--d:680">36.2%</text>
   <rect class="anim" style="--d:720" x="296" y="116" width="12" height="12" rx="3" fill="#3572A5"/>
   <text x="318" y="126" font-size="13" fill="#F2EFFB" class="anim" style="--d:760">Python</text>
   <text x="594" y="126" font-size="13" fill="#A69EC2" text-anchor="end" class="anim" style="--d:800">26.3%</text>
   <rect class="anim" style="--d:840" x="296" y="144" width="12" height="12" rx="3" fill="#3178c6"/>
   <text x="318" y="154" font-size="13" fill="#F2EFFB" class="anim" style="--d:880">TypeScript</text>
-  <text x="594" y="154" font-size="13" fill="#A69EC2" text-anchor="end" class="anim" style="--d:920">21.6%</text>
+  <text x="594" y="154" font-size="13" fill="#A69EC2" text-anchor="end" class="anim" style="--d:920">21.5%</text>
   <rect class="anim" style="--d:960" x="296" y="172" width="12" height="12" rx="3" fill="#e34c26"/>
   <text x="318" y="182" font-size="13" fill="#F2EFFB" class="anim" style="--d:1000">HTML</text>
   <text x="594" y="182" font-size="13" fill="#A69EC2" text-anchor="end" class="anim" style="--d:1040">8.9%</text>
